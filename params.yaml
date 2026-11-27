@@ -1,4 +1,24 @@
 seed: 42
+
 segmentation:
   window_sec: 10
   hop_sec: 5
+
+augmentation:
+  snr_db: 15
+  band_hz: [300, 3400]
+
+training:
+  cv_folds: 5
+
+  random_forest:
+    n_estimators: [300]
+    max_depth: [7]
+    min_samples_split: [10]
+    min_samples_leaf: [8]
+    max_features: [0.5]
+    class_weight: [balanced]
+
+  logistic:
+    C: [0.1]
+    class_weight: [balanced]

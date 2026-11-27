@@ -38,10 +38,24 @@ stages:
     outs:
       - data/features/handcrafted.csv
 
+  augment:
+    cmd: python -m vishing_detection.pipeline.augment
+    deps:
+      - data/raw/DS07_aslc448
+      - data/processed/segments.csv
+      - src/vishing_detection/pipeline/augment.py
+      - src/vishing_detection/pipeline/features.py
+    params:
+      - seed
+      - augmentation
+    outs:
+      - data/features/handcrafted_aug.csv
+
   train:
     cmd: python -m vishing_detection.pipeline.train
     deps:
       - data/features/handcrafted.csv
+      - data/features/handcrafted_aug.csv
       - data/processed/segments.csv
       - src/vishing_detection/pipeline/train.py
     params:
