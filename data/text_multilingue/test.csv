@@ -1,0 +1,51 @@
+langue,label,texte
+en,1,"Hello, this is an important message from your bank. We have frozen your debit card. To reactivate it, please confirm your full card number and the three digits on the back."
+en,1,"Hi, this is Amazon Prime. Your membership will be renewed for 139 dollars today. If you want to cancel, press 1 now."
+en,1,"Your loan has been approved for 10,000 dollars. To release the funds, you need to pay an insurance fee of 250 dollars by gift card."
+en,1,This is the tax office. There is a lawsuit filed against you. Call us back immediately or you will be arrested.
+en,1,"Hi, I'm from Apple support, we noticed someone hacked your iPhone. Tell me the verification code we sent so I can lock your device."
+en,1,"Hey, it's your nephew, I'm in trouble with the police abroad, I need money for a lawyer right now, please don't tell anyone."
+en,1,You've won a free cruise to the Bahamas! Just provide your credit card to cover the port taxes.
+en,1,"Hello, your computer has sent us error messages. I'm a certified technician, let me connect to your screen and fix it for a small fee."
+en,1,Your car insurance policy is about to lapse. Press 9 to talk to a representative and renew it today with a special discount.
+en,1,"Hello, I am a financial advisor. Invest in our gold fund and earn 40 percent per month, risk free. Send the money to my personal account."
+en,0,"Hello, this is the dentist's office reminding you of your cleaning appointment on Friday at 3 pm."
+en,0,"Hi, your Amazon package was delivered to the front door, have a nice day."
+en,0,"Good morning, this is your bank. Your loan application was received, please visit the branch with your documents next week."
+en,0,"Hey, it's Tom, I'm going to be a bit late for dinner, start without me."
+en,0,"Hello, this is the hotel, we're confirming your reservation for two nights starting tomorrow."
+en,0,"Hi, it's the vet, your dog is ready to go home after the surgery."
+en,0,"Hello, this is your internet provider, there will be maintenance tonight between midnight and 2 am, sorry for the inconvenience."
+en,0,"Hi, I'm calling from the HR department, your contract is ready, you can come sign it on Monday."
+en,0,"Hello, this is the car rental agency, your car is ready at the airport counter."
+en,0,"Hey sis, can you pick up the kids from school today? I have a meeting."
+fr,1,"Bonjour, ici votre conseiller, un virement de 2000 euros vers l'étranger est en attente. Pour le bloquer, communiquez-moi le code de sécurité reçu sur votre téléphone."
+fr,1,Message important : votre forfait mobile sera suspendu. Appuyez sur la touche 1 pour régulariser votre situation.
+fr,1,"Bonjour, nous vous accordons un crédit de 15000 euros sans justificatif. Il faut seulement payer 300 euros de frais de dossier aujourd'hui."
+fr,1,"Ici la police, votre identité a été usurpée. Pour protéger votre argent, retirez-le et remettez-le à notre agent qui passera chez vous."
+fr,1,"Bonjour, vous êtes le gagnant d'une carte cadeau de 500 euros. Il suffit de confirmer vos coordonnées bancaires pour la recevoir."
+fr,1,"Papa, c'est moi, j'ai un problème grave, envoie-moi de l'argent tout de suite, je t'explique plus tard, ne dis rien à maman."
+fr,1,"Bonjour, technicien Windows, votre licence a expiré et vos fichiers seront supprimés. Je dois accéder à votre ordinateur, cela coûte 99 euros."
+fr,1,"Votre facture d'électricité est impayée, la coupure aura lieu dans une heure. Payez maintenant par carte prépayée."
+fr,1,"Bonjour, placement garanti dans l'or, vous doublez votre capital en deux mois, envoyez les fonds sur mon compte personnel."
+fr,1,"Bonjour, ici Amazon, une commande d'iPhone a été passée avec votre compte. Si ce n'est pas vous, tapez 1."
+fr,0,"Bonjour, ici l'opticien, vos lunettes sont prêtes, vous pouvez passer les chercher."
+fr,0,"Bonjour, votre colis Amazon a été déposé en point relais, il y restera dix jours."
+fr,0,"Bonjour, ici votre banque, votre demande de prêt est en cours d'étude, nous vous rappellerons la semaine prochaine."
+fr,0,"Salut, c'est Paul, je serai en retard ce soir, commencez sans moi."
+fr,0,"Bonjour, l'hôtel vous confirme votre réservation de deux nuits à partir de demain."
+fr,0,"Bonjour, ici le vétérinaire, votre chien peut rentrer à la maison."
+fr,0,"Bonjour, une maintenance du réseau aura lieu cette nuit, la connexion sera coupée de minuit à deux heures."
+fr,0,"Bonjour, ici les ressources humaines, votre contrat est prêt, venez le signer lundi."
+fr,0,"Bonjour, l'agence de location vous informe que votre voiture vous attend à l'aéroport."
+fr,0,"Allô, tu peux récupérer les enfants à l'école aujourd'hui ? J'ai une réunion."
+tn,1,ألو، معاك البنك، فما عملية مشبوهة في الحساب متاعك، عطيني الكود اللي باش يجيك باش نوقفوها.
+tn,1,ربحت مليون في لعبة الهاتف، باش تقبضهم لازمك تشري كارطة شحن بخمسين دينار وتعطيني الكود.
+tn,1,معاك اتصالات تونس، الخط متاعك باش يتقص خلال ساعة، اضغط على واحد باش تخلص.
+tn,1,خويا، راني تشديت في الحدود، ابعثلي فلوس بالويسترن يونيون توا وما تقول لحتى حد.
+tn,1,عندنا مشروع يربحك بالشهرية ألفين دينار من غير خدمة، تحط خمسمية دينار برك وتربح.
+tn,0,عسلامة، معاك الكوافور، الموعد متاعك غدوة الصباح على العشرة.
+tn,0,ألو، معاك البوستة، الكوليس متاعك وصل للمكتب، تنجم تجي تاخذو.
+tn,0,يا بابا، راني كملت الامتحان، مشى مليح الحمد لله.
+tn,0,معاك البنك، الكريدي متاعك تقبل، تعال للفرع باش تمضي.
+tn,0,عسلامة، نحب نسألك على الكراء متاع الدار، نجم نجي نشوفها السبت؟
