@@ -1,0 +1,54 @@
+[
+  {
+    "head": "logistic",
+    "augmentation": false,
+    "hyperparameters": {
+      "C": 0.1,
+      "class_weight": "balanced"
+    },
+    "cv_auc_call": 0.800470588235294,
+    "val_auc_call": 0.7379032258064516,
+    "n_train_rows": 1164
+  },
+  {
+    "head": "logistic",
+    "augmentation": true,
+    "hyperparameters": {
+      "C": 0.1,
+      "class_weight": "balanced"
+    },
+    "cv_auc_call": 0.7750588235294117,
+    "val_auc_call": 0.6955645161290323,
+    "n_train_rows": 3492
+  },
+  {
+    "head": "rf",
+    "augmentation": false,
+    "hyperparameters": {
+      "class_weight": "balanced",
+      "max_depth": 7,
+      "max_features": 0.5,
+      "min_samples_leaf": 8,
+      "min_samples_split": 10,
+      "n_estimators": 300
+    },
+    "cv_auc_call": 0.7912941176470587,
+    "val_auc_call": 0.8195564516129032,
+    "n_train_rows": 1164
+  },
+  {
+    "head": "rf",
+    "augmentation": true,
+    "hyperparameters": {
+      "class_weight": "balanced",
+      "max_depth": 7,
+      "max_features": 0.5,
+      "min_samples_leaf": 8,
+      "min_samples_split": 10,
+      "n_estimators": 300
+    },
+    "cv_auc_call": 0.7781176470588236,
+    "val_auc_call": 0.8165322580645161,
+    "n_train_rows": 3492
+  }
+]
