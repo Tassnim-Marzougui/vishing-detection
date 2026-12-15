@@ -1,0 +1,182 @@
+schema: '2.0'
+stages:
+  validate:
+    cmd: python -m vishing_detection.pipeline.run_stage validate
+    deps:
+    - path: data/metadata/audio_manifest.csv
+      hash: md5
+      md5: 4579dfc0aa4283bab5c7f9fa145611de
+      size: 60446
+    - path: src/vishing_detection/pipeline/run_stage.py
+      hash: md5
+      md5: 17c8caa96d640228df0e158f9e63163d
+      size: 4361
+    outs:
+    - path: data/interim/quality.csv
+      hash: md5
+      md5: b8d58edecd4969902037e49e450a493d
+      size: 21596
+  prepare:
+    cmd: python -m vishing_detection.pipeline.run_stage prepare
+    deps:
+    - path: data/interim/quality.csv
+      hash: md5
+      md5: b8d58edecd4969902037e49e450a493d
+      size: 21596
+    - path: data/metadata/audio_manifest.csv
+      hash: md5
+      md5: 4579dfc0aa4283bab5c7f9fa145611de
+      size: 60446
+    - path: src/vishing_detection/pipeline/run_stage.py
+      hash: md5
+      md5: 17c8caa96d640228df0e158f9e63163d
+      size: 4361
+    params:
+      params.yaml:
+        segmentation:
+          window_sec: 10
+          hop_sec: 5
+    outs:
+    - path: data/processed/manifest.csv
+      hash: md5
+      md5: 4579dfc0aa4283bab5c7f9fa145611de
+      size: 60446
+    - path: data/processed/segments.csv
+      hash: md5
+      md5: efcf6655a8e6e0b1f6e9aed64648cd16
+      size: 204710
+  baselines:
+    cmd: python -m vishing_detection.pipeline.run_stage baselines
+    deps:
+    - path: data/processed/manifest.csv
+      hash: md5
+      md5: 4579dfc0aa4283bab5c7f9fa145611de
+      size: 60446
+    - path: data/processed/segments.csv
+      hash: md5
+      md5: efcf6655a8e6e0b1f6e9aed64648cd16
+      size: 204710
+    - path: src/vishing_detection/pipeline/run_stage.py
+      hash: md5
+      md5: 17c8caa96d640228df0e158f9e63163d
+      size: 4361
+    outs:
+    - path: reports/baselines.json
+      hash: md5
+      md5: 5752327614a1bd7da08eef354db430b4
+      size: 598
+  features_handcrafted:
+    cmd: python -m vishing_detection.pipeline.features
+    deps:
+    - path: data/processed/segments.csv
+      hash: md5
+      md5: efcf6655a8e6e0b1f6e9aed64648cd16
+      size: 204710
+    - path: data/raw/DS07_aslc448
+      hash: md5
+      md5: 38a5dbebe90c2b9b024b799df5d6e700.dir
+      size: 553606280
+      nfiles: 425
+    - path: src/vishing_detection/pipeline/features.py
+      hash: md5
+      md5: f8e8ab3bbf3e9e0168d71e3b7b83cf46
+      size: 1759
+    outs:
+    - path: data/features/handcrafted.csv
+      hash: md5
+      md5: b165881034a26b7a66e37a3e40c37bba
+      size: 1445564
+  train:
+    cmd: python -m vishing_detection.pipeline.train
+    deps:
+    - path: data/features/handcrafted.csv
+      hash: md5
+      md5: b165881034a26b7a66e37a3e40c37bba
+      size: 1445564
+    - path: data/processed/segments.csv
+      hash: md5
+      md5: efcf6655a8e6e0b1f6e9aed64648cd16
+      size: 204710
+    - path: src/vishing_detection/pipeline/train.py
+      hash: md5
+      md5: 50741e68ecb1645893261f89a3b1e254
+      size: 2794
+    params:
+      params.yaml:
+        seed: 42
+    outs:
+    - path: models/latest
+      hash: md5
+      md5: 8e9fd8757f615ef8213d3bdc0aad60ce.dir
+      size: 7294078
+      nfiles: 2
+  evaluate:
+    cmd: python -m vishing_detection.pipeline.evaluate
+    deps:
+    - path: data/features/handcrafted.csv
+      hash: md5
+      md5: b165881034a26b7a66e37a3e40c37bba
+      size: 1445564
+    - path: data/processed/segments.csv
+      hash: md5
+      md5: efcf6655a8e6e0b1f6e9aed64648cd16
+      size: 204710
+    - path: models/latest
+      hash: md5
+      md5: 8e9fd8757f615ef8213d3bdc0aad60ce.dir
+      size: 7294078
+      nfiles: 2
+    - path: reports/baselines.json
+      hash: md5
+      md5: 5752327614a1bd7da08eef354db430b4
+      size: 598
+    - path: src/vishing_detection/pipeline/evaluate.py
+      hash: md5
+      md5: 709eda97bd0631bc5fd5d9f7552f3863
+      size: 3938
+    - path: src/vishing_detection/pipeline/train.py
+      hash: md5
+      md5: 50741e68ecb1645893261f89a3b1e254
+      size: 2794
+    outs:
+    - path: reports/metrics.json
+      hash: md5
+      md5: c9cf4ba73584252e560a39d0444290fc
+      size: 6284
+  compare:
+    cmd: python -m vishing_detection.pipeline.compare
+    deps:
+    - path: data/features/handcrafted.csv
+      hash: md5
+      md5: b165881034a26b7a66e37a3e40c37bba
+      size: 1445564
+    - path: data/processed/manifest.csv
+      hash: md5
+      md5: 4579dfc0aa4283bab5c7f9fa145611de
+      size: 60446
+    - path: data/processed/segments.csv
+      hash: md5
+      md5: efcf6655a8e6e0b1f6e9aed64648cd16
+      size: 204710
+    - path: data/raw/DS07_aslc448
+      hash: md5
+      md5: 38a5dbebe90c2b9b024b799df5d6e700.dir
+      size: 553606280
+      nfiles: 425
+    - path: src/vishing_detection/pipeline/compare.py
+      hash: md5
+      md5: fc2969157652ec965b3921e5ba79abd1
+      size: 4571
+    - path: src/vishing_detection/pipeline/evaluate.py
+      hash: md5
+      md5: 709eda97bd0631bc5fd5d9f7552f3863
+      size: 3938
+    - path: src/vishing_detection/pipeline/train.py
+      hash: md5
+      md5: 50741e68ecb1645893261f89a3b1e254
+      size: 2794
+    outs:
+    - path: reports/compare.json
+      hash: md5
+      md5: 8cb479f22563a34cf2586aa093c01ffe
+      size: 10222

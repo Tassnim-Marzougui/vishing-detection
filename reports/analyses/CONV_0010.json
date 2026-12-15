@@ -1,0 +1,213 @@
+{
+  "fichier": "CONV_0010.wav",
+  "verdict": "SCAM - risque eleve",
+  "score_final": 0.75,
+  "scores": {
+    "contenu": 0.71,
+    "tactiques": 0.75,
+    "voix": 0.762
+  },
+  "poids": {
+    "contenu": 0.55,
+    "tactiques": 0.3,
+    "voix": 0.15
+  },
+  "langue": "ar",
+  "transcription": [
+    {
+      "debut": 0.0,
+      "fin": 4.2,
+      "texte": "قلو يا باشا، معك أحمد من شركة كريبتو انذيست"
+    },
+    {
+      "debut": 4.2,
+      "fin": 9.4,
+      "texte": "عندنا فرصة ذهبية في البيتكوين، هتخليك مليونير في شهرين"
+    },
+    {
+      "debut": 9.4,
+      "fin": 11.4,
+      "texte": "مليونير في شهرين؟"
+    },
+    {
+      "debut": 11.4,
+      "fin": 14.0,
+      "texte": "دا كلام مبالغ في شوية"
+    },
+    {
+      "debut": 14.0,
+      "fin": 16.2,
+      "texte": "لا والله يا بي"
+    },
+    {
+      "debut": 16.2,
+      "fin": 22.4,
+      "texte": "عندنا نظام ذكاء استناعي بيتداوى الأوتوماتيك وبيكسب كل يوم"
+    },
+    {
+      "debut": 22.4,
+      "fin": 26.8,
+      "texte": "كل اللي عليك تحط عشر تلاث جنية وتعط تتفرج"
+    },
+    {
+      "debut": 26.8,
+      "fin": 29.8,
+      "texte": "ومين دعماً لثلوسي?"
+    },
+    {
+      "debut": 29.8,
+      "fin": 33.8,
+      "texte": "يا بي أنا بضمن لك شخصياً"
+    },
+    {
+      "debut": 33.8,
+      "fin": 37.4,
+      "texte": "عندنا آلاف العملاء اللي كسب ملايين"
+    },
+    {
+      "debut": 37.4,
+      "fin": 40.4,
+      "texte": "هبعت لك لنك التزجيل دلوقتي"
+    },
+    {
+      "debut": 40.4,
+      "fin": 45.4,
+      "texte": "الفرصة دي مش هتتكرر تاني والأماكن خلصت تقريباً"
+    }
+  ],
+  "contenu": {
+    "proba": 0.7095255917661404,
+    "mots_scam": {
+      "الاوتوماتيك": 0.014,
+      "الاف": 0.013,
+      "جنيه": 0.009,
+      "فرصه": 0.008,
+      "دلوقتي": 0.007,
+      "هبعت": 0.007,
+      "الفرصه": 0.007,
+      "والاماكن": 0.006
+    },
+    "mots_normal": {
+      "يوم": -0.007,
+      "التزجيل": -0.01,
+      "والله": -0.01,
+      "البيتكوين": -0.011,
+      "تقريبا": -0.017
+    },
+    "texte": "قلو يا باشا معك احمد من شركه كريبتو انذيست عندنا فرصه ذهبيه في البيتكوين هتخليك مليونير في شهرين مليونير في شهرين دا كلام مبالغ في شويه لا والله يا بي عندنا نظام ذكاء استناعي بيتداوي الاوتوماتيك وبيكسب كل يوم كل اللي عليك تحط عشر تلاث جنيه وتعط تتفرج ومين دعما لثلوسي يا بي انا بضمن لك شخصيا عندنا الاف العملاء اللي كسب ملايين هبعت لك لنك التزجيل دلوقتي الفرصه دي مش هتتكرر تاني والاماكن خلصت تقريبا"
+  },
+  "tactiques": {
+    "score": 0.7497499999999999,
+    "trouve": {
+      "pression_financiere": [
+        "بيتكوين"
+      ],
+      "urgence": [
+        "مش هتتكرر"
+      ],
+      "offre_irrealiste": [
+        "فرصه ذهبيه",
+        "مليونير"
+      ]
+    },
+    "preuves": [
+      {
+        "debut": 4.2,
+        "fin": 9.4,
+        "texte": "عندنا فرصة ذهبية في البيتكوين، هتخليك مليونير في شهرين",
+        "tactiques": [
+          "pression_financiere",
+          "offre_irrealiste"
+        ]
+      },
+      {
+        "debut": 9.4,
+        "fin": 11.4,
+        "texte": "مليونير في شهرين؟",
+        "tactiques": [
+          "offre_irrealiste"
+        ]
+      },
+      {
+        "debut": 40.4,
+        "fin": 45.4,
+        "texte": "الفرصة دي مش هتتكرر تاني والأماكن خلصت تقريباً",
+        "tactiques": [
+          "urgence"
+        ]
+      }
+    ]
+  },
+  "voix": {
+    "proba": 0.7624963404004,
+    "duree": 45.2715,
+    "seuil": 0.54,
+    "morceaux": [
+      {
+        "debut": 0.0,
+        "fin": 10.0,
+        "proba": 0.635
+      },
+      {
+        "debut": 5.0,
+        "fin": 15.0,
+        "proba": 0.709
+      },
+      {
+        "debut": 10.0,
+        "fin": 20.0,
+        "proba": 0.683
+      },
+      {
+        "debut": 15.0,
+        "fin": 25.0,
+        "proba": 0.807
+      },
+      {
+        "debut": 20.0,
+        "fin": 30.0,
+        "proba": 0.672
+      },
+      {
+        "debut": 25.0,
+        "fin": 35.0,
+        "proba": 0.243
+      },
+      {
+        "debut": 30.0,
+        "fin": 40.0,
+        "proba": 0.475
+      },
+      {
+        "debut": 35.0,
+        "fin": 45.0,
+        "proba": 0.771
+      }
+    ],
+    "pire_passage": [
+      15.0,
+      25.0
+    ],
+    "familles": {
+      "rythme / debit de parole": 1.348,
+      "pauses / silences": 0.785,
+      "acceleration du debit": -0.515,
+      "brillance du timbre": -0.437,
+      "bruit / voix monotone": -0.328,
+      "hauteur de la voix (pitch)": -0.301,
+      "richesse du timbre": 0.232,
+      "volume / energie": 0.131,
+      "melodie de la voix": 0.081,
+      "sons souffles (s, ch, f)": 0.08,
+      "timbre de la voix": -0.013
+    }
+  },
+  "raisons": [
+    "[Pression financiere / demande d'argent] mots detectes : بيتكوين. L'appelant demande de payer, transferer ou investir de l'argent.",
+    "[Urgence artificielle] mots detectes : مش هتتكرر. On presse la victime pour l'empecher de reflechir ou de verifier.",
+    "[Offre trop belle pour etre vraie] mots detectes : فرصه ذهبيه, مليونير. Gains enormes, salaire tres eleve ou prix 'imbattable' : c'est l'appat classique (investissement, emploi, location).",
+    "Le modele texte estime que le contenu ressemble a une ARNAQUE (71%). Mots qui ont le plus pousse vers 'scam' : الاوتوماتيك, الاف, جنيه, فرصه, دلوقتي, هبعت, الفرصه, والاماكن.",
+    "Voix : risque 76% (seuil 54%), passage le plus suspect 15-25 s. Elements qui ont le plus compte : rythme / debit de parole (vers scam), pauses / silences (vers scam), acceleration du debit (vers normal).",
+    "Attention : la voix compte peu (15-20 %) car le modele audio a appris sur des voix de synthese."
+  ]
+}

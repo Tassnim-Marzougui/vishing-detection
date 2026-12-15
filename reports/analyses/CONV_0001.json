@@ -1,0 +1,111 @@
+{
+  "fichier": "CONV_0001.wav",
+  "verdict": "NOT SCAM",
+  "score_final": 0.125,
+  "scores": {
+    "contenu": 0.184,
+    "tactiques": 0.0,
+    "voix": 0.16
+  },
+  "poids": {
+    "contenu": 0.55,
+    "tactiques": 0.3,
+    "voix": 0.15
+  },
+  "langue": "ar",
+  "transcription": [
+    {
+      "debut": 0.0,
+      "fin": 7.0,
+      "texte": "ألو، يا فندم، معاك من مصلاحة الأحوال المدنية، شهادة الميلاد اللي طلبتها، جهزة"
+    },
+    {
+      "debut": 7.68,
+      "fin": 10.6,
+      "texte": "تمام، أروح فيم، أستلمها"
+    },
+    {
+      "debut": 12.24,
+      "fin": 16.24,
+      "texte": "نفس المكتب، خد معاك الإيصال والبطاقة"
+    },
+    {
+      "debut": 17.6,
+      "fin": 20.04,
+      "texte": "ممكن حد غيري، يستلمها"
+    },
+    {
+      "debut": 21.36,
+      "fin": 23.64,
+      "texte": "أه، بتوكيل، مؤثق"
+    }
+  ],
+  "contenu": {
+    "proba": 0.18431598221061235,
+    "mots_scam": {
+      "اروح": 0.008,
+      "غيري": 0.007,
+      "الاحوال": 0.006,
+      "حد": 0.006,
+      "مؤثق": 0.005
+    },
+    "mots_normal": {
+      "نفس": -0.008,
+      "والبطاقه": -0.009,
+      "المكتب": -0.013,
+      "استلمها": -0.015,
+      "تمام": -0.03
+    },
+    "texte": "الو يا فندم معاك من مصلاحه الاحوال المدنيه شهاده الميلاد اللي طلبتها جهزه تمام اروح فيم استلمها نفس المكتب خد معاك الايصال والبطاقه ممكن حد غيري يستلمها اه بتوكيل مؤثق"
+  },
+  "tactiques": {
+    "score": 0.0,
+    "trouve": {},
+    "preuves": []
+  },
+  "voix": {
+    "proba": 0.160328919535818,
+    "duree": 24.5595,
+    "seuil": 0.54,
+    "morceaux": [
+      {
+        "debut": 0.0,
+        "fin": 10.0,
+        "proba": 0.168
+      },
+      {
+        "debut": 5.0,
+        "fin": 15.0,
+        "proba": 0.095
+      },
+      {
+        "debut": 10.0,
+        "fin": 20.0,
+        "proba": 0.219
+      }
+    ],
+    "pire_passage": [
+      10.0,
+      20.0
+    ],
+    "familles": {
+      "rythme / debit de parole": -0.788,
+      "acceleration du debit": -0.764,
+      "timbre de la voix": -0.466,
+      "hauteur de la voix (pitch)": 0.384,
+      "volume / energie": 0.254,
+      "melodie de la voix": -0.183,
+      "brillance du timbre": -0.149,
+      "bruit / voix monotone": -0.132,
+      "pauses / silences": -0.119,
+      "richesse du timbre": 0.09,
+      "sons souffles (s, ch, f)": 0.045
+    }
+  },
+  "raisons": [
+    "Le modele texte estime que le contenu ressemble a un appel NORMAL (18%). Mots typiques d'un appel normal : نفس, والبطاقه, المكتب, استلمها, تمام.",
+    "Aucune tactique de manipulation detectee (pas de code demande, pas d'argent, pas d'urgence, pas de menace).",
+    "Voix : risque 16% (seuil 54%), passage le plus suspect 10-20 s. Elements qui ont le plus compte : rythme / debit de parole (vers normal), acceleration du debit (vers normal), timbre de la voix (vers normal).",
+    "Attention : la voix compte peu (15-20 %) car le modele audio a appris sur des voix de synthese."
+  ]
+}

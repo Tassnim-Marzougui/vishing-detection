@@ -1,0 +1,6 @@
+Jeu,N,Accuracy,Precision,Recall,F1,Faux positifs,Faux negatifs
+AR test (ASLC-448),64,1.0,1.0,1.0,1.0,0,0
+EN+FR+TN test,50,0.98,1.0,0.96,0.98,0,1
+EN test,20,1.0,1.0,1.0,1.0,0,0
+FR test,20,0.95,1.0,0.9,0.947,0,1
+TN test,10,1.0,1.0,1.0,1.0,0,0

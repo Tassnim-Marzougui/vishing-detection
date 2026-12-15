@@ -1,0 +1,168 @@
+{
+  "fichier": "CONV_0025.wav",
+  "verdict": "SCAM - risque eleve",
+  "score_final": 0.702,
+  "scores": {
+    "contenu": 0.731,
+    "tactiques": 0.615,
+    "voix": 0.769
+  },
+  "poids": {
+    "contenu": 0.55,
+    "tactiques": 0.3,
+    "voix": 0.15
+  },
+  "langue": "ar",
+  "transcription": [
+    {
+      "debut": 0.0,
+      "fin": 6.96,
+      "texte": "مرحباً أنا صديق بن عمك وهو في المستشفى ومحتاج فلوس عملية عاجلة"
+    },
+    {
+      "debut": 8.4,
+      "fin": 10.8,
+      "texte": "صديق مين ابن عم ميمين"
+    },
+    {
+      "debut": 13.05,
+      "fin": 17.65,
+      "texte": "أبو سعيد هو في حالة حرجة ومحتاج 20 ألف ريال"
+    },
+    {
+      "debut": 18.21,
+      "fin": 21.05,
+      "texte": "أعطاني رقمك وطلب مساعدتك"
+    },
+    {
+      "debut": 21.89,
+      "fin": 24.57,
+      "texte": "خليمي التصل بأبو سعيد أولاً"
+    },
+    {
+      "debut": 24.57,
+      "fin": 32.13,
+      "texte": "تلفونه مكفول الوضع حرج جداً حول المبلغ الآم وتتأكد بعدين"
+    }
+  ],
+  "contenu": {
+    "proba": 0.7308127342538957,
+    "mots_scam": {
+      "حول": 0.021,
+      "عمليه": 0.02,
+      "ريال": 0.018,
+      "فلوس": 0.014,
+      "رقمك": 0.014,
+      "ومحتاج": 0.014,
+      "تلفونه": 0.012,
+      "الف": 0.01
+    },
+    "mots_normal": {
+      "ابن": -0.006,
+      "صديق": -0.007,
+      "التصل": -0.01,
+      "سعيد": -0.01,
+      "مرحبا": -0.013
+    },
+    "texte": "مرحبا انا صديق بن عمك وهو في المستشفي ومحتاج فلوس عمليه عاجله صديق مين ابن عم ميمين ابو سعيد هو في حاله حرجه ومحتاج 20 الف ريال اعطاني رقمك وطلب مساعدتك خليمي التصل بابو سعيد اولا تلفونه مكفول الوضع حرج جدا حول المبلغ الام وتتاكد بعدين"
+  },
+  "tactiques": {
+    "score": 0.615,
+    "trouve": {
+      "pression_financiere": [
+        "حول",
+        "فلوس",
+        "مبلغ"
+      ],
+      "urgence": [
+        "الوضع حرج",
+        "حاله حرجه",
+        "عاجل"
+      ]
+    },
+    "preuves": [
+      {
+        "debut": 0.0,
+        "fin": 6.96,
+        "texte": "مرحباً أنا صديق بن عمك وهو في المستشفى ومحتاج فلوس عملية عاجلة",
+        "tactiques": [
+          "pression_financiere",
+          "urgence"
+        ]
+      },
+      {
+        "debut": 13.05,
+        "fin": 17.65,
+        "texte": "أبو سعيد هو في حالة حرجة ومحتاج 20 ألف ريال",
+        "tactiques": [
+          "urgence"
+        ]
+      },
+      {
+        "debut": 24.57,
+        "fin": 32.13,
+        "texte": "تلفونه مكفول الوضع حرج جداً حول المبلغ الآم وتتأكد بعدين",
+        "tactiques": [
+          "pression_financiere",
+          "urgence"
+        ]
+      }
+    ]
+  },
+  "voix": {
+    "proba": 0.7685610243302022,
+    "duree": 33.1035,
+    "seuil": 0.54,
+    "morceaux": [
+      {
+        "debut": 0.0,
+        "fin": 10.0,
+        "proba": 0.84
+      },
+      {
+        "debut": 5.0,
+        "fin": 15.0,
+        "proba": 0.6
+      },
+      {
+        "debut": 10.0,
+        "fin": 20.0,
+        "proba": 0.61
+      },
+      {
+        "debut": 15.0,
+        "fin": 25.0,
+        "proba": 0.855
+      },
+      {
+        "debut": 20.0,
+        "fin": 30.0,
+        "proba": 0.562
+      }
+    ],
+    "pire_passage": [
+      15.0,
+      25.0
+    ],
+    "familles": {
+      "rythme / debit de parole": 0.634,
+      "timbre de la voix": 0.53,
+      "acceleration du debit": 0.424,
+      "hauteur de la voix (pitch)": -0.276,
+      "bruit / voix monotone": -0.238,
+      "brillance du timbre": -0.222,
+      "richesse du timbre": 0.1,
+      "pauses / silences": 0.082,
+      "melodie de la voix": 0.075,
+      "sons souffles (s, ch, f)": 0.049,
+      "volume / energie": 0.018
+    }
+  },
+  "raisons": [
+    "[Pression financiere / demande d'argent] mots detectes : حول, فلوس, مبلغ. L'appelant demande de payer, transferer ou investir de l'argent.",
+    "[Urgence artificielle] mots detectes : الوضع حرج, حاله حرجه, عاجل. On presse la victime pour l'empecher de reflechir ou de verifier.",
+    "Le modele texte estime que le contenu ressemble a une ARNAQUE (73%). Mots qui ont le plus pousse vers 'scam' : حول, عمليه, ريال, فلوس, رقمك, ومحتاج, تلفونه, الف.",
+    "Voix : risque 77% (seuil 54%), passage le plus suspect 15-25 s. Elements qui ont le plus compte : rythme / debit de parole (vers scam), timbre de la voix (vers scam), acceleration du debit (vers scam).",
+    "Attention : la voix compte peu (15-20 %) car le modele audio a appris sur des voix de synthese."
+  ]
+}

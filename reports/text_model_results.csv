@@ -1,0 +1,7 @@
+Jeu,N,Accuracy,Precision,Recall,F1,AUC
+AR validation,63,1.0,1.0,1.0,1.0,1.0
+AR test,64,1.0,1.0,1.0,1.0,1.0
+EN+FR+TN test,50,0.92,0.957,0.88,0.917,0.989
+EN test,20,0.9,0.9,0.9,0.9,0.99
+FR test,20,0.9,1.0,0.8,0.889,0.98
+TN test,10,1.0,1.0,1.0,1.0,1.0
